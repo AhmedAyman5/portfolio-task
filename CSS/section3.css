@@ -1,0 +1,140 @@
+main div.section3{
+    width: 100%;
+    height: 100vh;
+
+    background-color: #080808;
+    
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+/*  */
+div.section3 div.Tcontainer{
+    width: 72%;
+    height: 85%;
+    
+    display: flex;
+    flex-direction: column;
+    justify-content: flex-start;
+    align-items: stretch;
+    gap: 38px;
+}
+
+/*  */
+div.Tcontainer div.head{
+    text-align: center;
+}
+div.Tcontainer div.head h2{
+    color: #ffffff;
+    font-size: 34px;
+    /* vertical-align: bottom; */
+}
+div.Tcontainer div.head p{
+    font-size: 14px;
+    color: #9C9C9C;
+    line-height: 24px;
+    letter-spacing: 1%;
+}
+
+/*  */
+div.Tcontainer div.testimonials{
+    flex: 1;
+
+    display: flex;
+    flex-direction: column;
+
+    justify-content: flex-start;
+    gap: 30px;
+}
+div.testimonials div.row{
+    flex: 1;
+
+    display: flex;
+    justify-content: flex-start;
+    gap: 30px;
+
+    padding: 0 30px;
+}
+
+/*  */
+div.testimonials div.row div.box{
+    flex: 1;
+    padding: 30px;
+
+    border-left: 1px solid #484848;
+    border-right: 1px solid #1B1B1B00;
+
+    /* top, bottom */
+    border-top: 1px solid;    
+    border-bottom: 1px solid;
+
+    border-image-source: linear-gradient(to right, #484848, #1B1B1B00);
+    border-image-slice: 1;
+
+    border-radius: 6px;
+    background-clip: padding-box;
+
+    position: relative;
+}
+div.testimonials div.row div.box::before {
+    content: "❝";
+
+    font-family: "Raleway", sans-serif;
+    font-optical-sizing: auto;
+    font-weight: 400;
+    font-size: 45px;
+    color: #ffffff;
+
+    position: absolute;
+    top: -25px;
+    left: 20px;
+
+    background-color: #080808;
+    padding: 0px 2px;
+}
+
+
+
+div.testimonials div.row p{
+    font-size: 14px;
+    line-height: 24px;
+    letter-spacing: 1%;
+    color: #9C9C9C;
+}
+
+div.testimonials div.row div.client{
+    margin-top: 30px;
+
+    display: flex;
+    justify-content: flex-start;
+    align-items: center;
+    gap: 20px;
+}
+div.testimonials div.row div.client div.cn{
+    font-size: 18px;
+    line-height: 100%;
+    color: #ffffff;
+}
+
+div.testimonials div.row div.client div.client-pic{
+    background-repeat: no-repeat;
+    background-position: top left;
+    background-size: cover;
+
+    width: 50px;
+    height: 50px;
+    border-radius: 50%;
+}
+div.client div.c1{
+    background-image: url(../imgs/clients/c1.png);
+}
+div.client div.c2{
+    background-image: url(../imgs/clients/c2.png);
+}
+div.client div.c3{
+    background-image: url(../imgs/clients/c3.png);
+}
+div.client div.c4{
+    background-image: url(../imgs/clients/c4.png);
+}

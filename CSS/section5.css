@@ -1,0 +1,140 @@
+main div.section5{
+    width: 100%;
+    height: 100vh;
+
+    background-color: #080808;
+    
+    display: flex;
+    flex-direction: column;
+    justify-content: flex-start;
+}
+/*  */
+
+div.section5 div.contact div.head{
+    text-align: center;
+}
+div.section5 div.contact div.head h2{
+    color: #ffffff;
+    font-size: 34px;
+}
+div.section5 div.contact div.head p{
+    font-size: 14px;
+    color: #9C9C9C;
+    line-height: 24px;
+    letter-spacing: 1%;
+    margin-top: 10px;
+}
+
+
+div.section5 div.contact{
+    height: 90%;
+
+    padding: 50px 0px;
+
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+/*  */
+
+div.form-container{
+    flex: 1;
+
+    width: 350px;
+
+    padding-top: 40px;
+}
+div.form-container form{
+    display: flex;
+    flex-direction: column;
+}
+div.form-container form label{
+    font-family: "IBM Plex Mono", monospace;
+    font-weight: 600;
+    font-style: bold;
+
+    font-size: 14px;
+    color: #ffffff;
+    vertical-align: middle;
+}
+div.form-container form div{
+    display: flex;
+    flex-direction: column;
+    gap: 3px;
+}
+div.form-container form input{
+    width: 100%;
+    height: 40px;
+
+    border: 1px solid #D8D8D8;
+    border-radius: 4px;
+
+    padding: 0px 12px;
+    
+    margin-bottom: 20px;
+
+    background-color: #F8F8F8;
+    outline: 0;
+
+    font-family: "IBM Plex Mono", monospace;
+    font-weight: 400;
+    font-style: normal;
+    color: #757575;
+}
+
+div.form-container form textarea{
+    width: 100%;
+    height: 120px;
+
+    border: 1px solid #D8D8D8;
+    border-radius: 4px;
+
+    padding: 8px 12px 0px 12px;
+    
+    margin-bottom: 20px;
+
+    background-color: #F8F8F8;
+    outline: 0;
+
+    font-family: "IBM Plex Mono", monospace;
+    font-weight: 400;
+    font-style: normal;
+    color: #757575;
+}
+
+div.form-container form button{
+    width: 100%;
+    height: 50px;
+
+    border: 1px solid #62BA1B;
+    border-radius: 4px;
+
+    background-color: #3F8E00;
+
+    padding: 16px 24px;
+
+    box-shadow: 0px 8px 30px 0px #3F8E004D;
+
+    color: #ffffff;
+    font-size: 15px;
+
+    cursor: pointer;
+}
+
+
+/* Footer */
+div.section5 footer{
+    flex: 1;
+
+    background-color: #1B1B1B;
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+footer p{
+    color: #9C9C9C;
+    font-size: 20px;
+}
